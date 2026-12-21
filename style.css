@@ -450,7 +450,7 @@ button {
 /* Project visual area */
 
 .project-visual {
-  min-height: 190px;
+  min-height: 160px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -458,6 +458,23 @@ button {
   gap: 12px;
   position: relative;
   overflow: hidden;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.tags span {
+  display: inline-block;
+  padding: 7px 12px;
+  background: #15233a;
+  border: 1px solid #2b4263;
+  border-radius: 6px;
+  color: #a9c8f5;
+  font-size: 0.8rem;
+  line-height: 1.4;
 }
 
 .chat-visual {
@@ -516,6 +533,13 @@ button {
   margin-bottom: 22px;
 }
 
+.project-index {
+  font-size: 4.5rem;
+  font-weight: 800;
+  letter-spacing: -5px;
+  color: rgba(255, 255, 255, 0.18);
+  line-height: 1;
+}
 /* Personal contribution */
 
 .contribution {
@@ -566,22 +590,6 @@ button {
   font-size: 0.8rem;
   margin-top: auto;
   padding-top: 15px;
-}
-
-/* Mobile */
-
-@media (max-width: 650px) {
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .project-visual {
-    min-height: 160px;
-  }
-
-  .project-body {
-    padding: 22px;
-  }
 }
 
 /* =================================
@@ -651,6 +659,23 @@ button {
 
 .skill-card h3 {
   margin-bottom: 20px;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-list span {
+  display: inline-block;
+  padding: 8px 14px;
+  background: var(--surface-light);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--primary-light);
+  font-size: 0.85rem;
+  line-height: 1.4;
 }
 
 .languages {
@@ -759,13 +784,14 @@ footer a:hover {
    13. RESPONSIVE DESIGN
 ================================= */
 
+/* Tablet */
 @media (max-width: 900px) {
   .nav-links {
-    gap: 15px;
+    gap: 12px;
   }
 
   .nav-links a {
-    font-size: 0.8rem;
+    font-size: 0.75rem;
   }
 
   .hero {
@@ -794,6 +820,7 @@ footer a:hover {
   }
 }
 
+/* Mobile */
 @media (max-width: 650px) {
   .nav-container {
     min-height: 65px;
@@ -813,7 +840,7 @@ footer a:hover {
     top: 65px;
     left: 0;
     right: 0;
-    background: #101a2d;
+    background: var(--surface);
     padding: 20px;
     border-bottom: 1px solid var(--border);
     flex-direction: column;
@@ -835,7 +862,8 @@ footer a:hover {
     font-size: 2.8rem;
   }
 
-  .social-links {
+  .social-links,
+  .contact-links {
     gap: 17px;
     flex-wrap: wrap;
   }
@@ -850,13 +878,16 @@ footer a:hover {
     grid-template-columns: 1fr;
   }
 
-  .about-highlights {
-    grid-template-columns: repeat(2, 1fr);
+  .project-visual {
+    min-height: 160px;
   }
 
-  .contact-links {
-    gap: 18px;
-    flex-wrap: wrap;
+  .project-body {
+    padding: 22px;
+  }
+
+  .about-highlights {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   footer .container {
@@ -865,6 +896,7 @@ footer a:hover {
   }
 }
 
+/* Reduced motion accessibility */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
