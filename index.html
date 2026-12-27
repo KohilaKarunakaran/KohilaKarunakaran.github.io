@@ -21,24 +21,41 @@
         <a href="#" class="logo">K<span>.</span>K</a>
 
         <div class="nav-links" id="navLinks">
-          <a href="#about">About</a>
-          <a href="#services">What I Do</a>
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
+          <a href="#about" data-en="About" data-fi="Tietoa minusta">About</a>
+          <a href="#services" data-en="What I Do" data-fi="Osaamiseni"
+            >What I Do</a
+          >
+          <a href="#projects" data-en="Projects" data-fi="Projektit"
+            >Projects</a
+          >
+          <a href="#experience" data-en="Experience" data-fi="Työkokemus"
+            >Experience</a
+          >
+          <a href="#education" data-en="Education" data-fi="Koulutus"
+            >Education</a
+          >
+          <a href="#skills" data-en="Skills" data-fi="Taidot">Skills</a>
+          <a href="#contact" data-en="Contact" data-fi="Yhteystiedot"
+            >Contact</a
+          >
+        </div>
+
+        <div class="language-switch">
+          <button type="button" class="lang-btn active" data-lang="en">
+            EN
+          </button>
+          <button type="button" class="lang-btn" data-lang="fi">FI</button>
         </div>
 
         <a
           href="Kohila_Karunakaran_CV.pdf"
+          data-en-href="Kohila_Karunakaran_CV.pdf"
+          data-fi-href="Kohila_Karunakaran_Ansioluettelo.pdf"
           class="nav-button"
           target="_blank"
-          rel="noopener noreferrer"
         >
-          View CV ↗
+          <span data-en="View CV ↗" data-fi="Näytä CV ↗">View CV ↗</span>
         </a>
-
         <button
           class="menu-toggle"
           id="menuToggle"
@@ -56,33 +73,57 @@
         <div class="hero-content">
           <p class="eyebrow">
             <span class="status-dot"></span>
-            ICT STUDENT · FINLAND
+            <span
+              data-en="ICT STUDENT · FINLAND"
+              data-fi="ICT-OPISKELIJA · SUOMI"
+            >
+              ICT STUDENT · FINLAND
+            </span>
           </p>
 
           <h1>
-            Hi, I'm <span class="gradient-text">Kohila</span>.
+            <span data-en="Hi, I'm" data-fi="Hei, olen">Hi, I'm</span>
+            <span class="gradient-text">Kohila</span>.
             <br />
-            Building digital
+            <span data-en="Building digital" data-fi="Rakennan digitaalisia">
+              Building digital
+            </span>
             <br />
-            experiences.
+            <span data-en="experiences." data-fi="ratkaisuja.">
+              experiences.
+            </span>
           </h1>
 
-          <p class="hero-description">
+          <p
+            class="hero-description"
+            data-en="I am an ICT student at HAMK, Finland, with practical experience in front-end development and software testing. I enjoy building web applications, solving problems and exploring new technologies."
+            data-fi="Opiskelen tieto- ja viestintätekniikkaa HAMKissa Suomessa. Minulla on käytännön kokemusta frontend-kehityksestä ja ohjelmistotestauksesta. Pidän verkkosovellusten kehittämisestä, ongelmanratkaisusta ja uusien teknologioiden oppimisesta."
+          >
             I am an ICT student at HAMK, Finland, with practical experience in
             front-end development and software testing. I enjoy building web
             applications, solving problems and exploring new technologies.
           </p>
 
           <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary"> Explore my work → </a>
+            <a
+              href="#projects"
+              class="btn btn-primary"
+              data-en="Explore my work →"
+              data-fi="Tutustu projekteihini →"
+            >
+              Explore my work →
+            </a>
 
             <a
               href="Kohila_Karunakaran_CV.pdf"
+              data-en-href="Kohila_Karunakaran_CV.pdf"
+              data-fi-href="Kohila_Karunakaran_Ansioluettelo.pdf"
               class="btn btn-outline"
-              target="_blank"
-              rel="noopener noreferrer"
+              download
             >
-              Download CV ↓
+              <span data-en="Download CV ↓" data-fi="Lataa CV ↓"
+                >Download CV ↓</span
+              >
             </a>
           </div>
 
@@ -109,38 +150,80 @@
           <div class="profile-card">
             <div class="profile-card-top">
               <span></span><span></span><span></span>
-              <p>developer.js</p>
+              <p data-en="developer.js" data-fi="kehittäjä.js">developer.js</p>
             </div>
 
             <div class="code-content">
               <p><span class="code-purple">const</span> developer = {</p>
+
               <p class="indent">
                 name: <span class="code-green">'Kohila'</span>,
               </p>
+
               <p class="indent">
-                education: <span class="code-green">'ICT'</span>,
+                education:
+                <span
+                  class="code-green"
+                  data-en="'ICT'"
+                  data-fi="'Tieto- ja viestintätekniikka'"
+                  >'ICT'</span
+                >,
               </p>
+
               <p class="indent">
-                location: <span class="code-green">'Finland'</span>,
+                location:
+                <span class="code-green" data-en="'Finland'" data-fi="'Suomi'"
+                  >'Finland'</span
+                >,
               </p>
-              <p class="indent">interests: [</p>
+
+              <p class="indent">
+                interests:
+                <span data-en="[" data-fi="[">[</span>
+              </p>
+
               <p class="indent2">
-                <span class="code-yellow">'Web Development'</span>,
+                <span
+                  class="code-yellow"
+                  data-en="'Web Development'"
+                  data-fi="'Verkkokehitys'"
+                  >'Web Development'</span
+                >,
               </p>
+
               <p class="indent2">
-                <span class="code-yellow">'Software Testing'</span>,
+                <span
+                  class="code-yellow"
+                  data-en="'Software Testing'"
+                  data-fi="'Ohjelmistotestaus'"
+                  >'Software Testing'</span
+                >,
               </p>
+
               <p class="indent2">
-                <span class="code-yellow">'Cybersecurity'</span>
+                <span
+                  class="code-yellow"
+                  data-en="'Cybersecurity'"
+                  data-fi="'Kyberturvallisuus'"
+                  >'Cybersecurity'</span
+                >
               </p>
+
               <p class="indent">]</p>
               <p>};</p>
               <br />
+
               <p>
                 <span class="code-purple">console</span>.log(
-                <span class="code-green">'Hello, Recruiters!'</span>
+                <span
+                  class="code-green"
+                  data-en="'Hello, Recruiters!'"
+                  data-fi="'Hei, rekrytoijat!'"
+                  >'Hello, Recruiters!'</span
+                >
                 );
               </p>
+
               <p class="cursor">▌</p>
             </div>
           </div>
@@ -150,26 +233,40 @@
       <!-- ABOUT -->
       <section class="section container" id="about">
         <div class="section-heading">
-          <p class="eyebrow">GET TO KNOW ME</p>
-          <h2>About <span class="gradient-text">Me</span></h2>
+          <p class="eyebrow" data-en="GET TO KNOW ME" data-fi="TUTUSTU MINUUN">
+            GET TO KNOW ME
+          </p>
+          <h2>
+            <span data-en="About" data-fi="Tietoa">About</span>
+            <span class="gradient-text" data-en="Me" data-fi="minusta">Me</span>
+          </h2>
         </div>
 
         <div class="about-content">
           <div>
-            <p>
+            <p
+              data-en="I am an ICT student at Häme University of Applied Sciences (HAMK), Finland, pursuing a Bachelor's degree in Information and Communication Technology."
+              data-fi="Opiskelen tieto- ja viestintätekniikkaa Hämeen ammattikorkeakoulussa (HAMK) Suomessa. Suoritan insinööritutkintoa tieto- ja viestintätekniikan alalla."
+            >
               I am an ICT student at Häme University of Applied Sciences (HAMK),
               Finland, pursuing a Bachelor's degree in Information and
               Communication Technology.
             </p>
 
-            <p>
+            <p
+              data-en="I have practical experience in front-end web development and software quality assurance through two internships. I enjoy working collaboratively, exploring new technologies and developing practical software solutions."
+              data-fi="Minulla on käytännön kokemusta frontend-verkkokehityksestä ja ohjelmistojen laadunvarmistuksesta kahden harjoittelujakson kautta. Pidän yhteistyöstä, uusien teknologioiden tutkimisesta ja käytännöllisten ohjelmistoratkaisujen kehittämisestä."
+            >
               I have practical experience in front-end web development and
               software quality assurance through two internships. I enjoy
               working collaboratively, exploring new technologies and developing
               practical software solutions.
             </p>
 
-            <p>
+            <p
+              data-en="I am currently expanding my knowledge of software development, cloud technologies and cybersecurity."
+              data-fi="Syvennän parhaillaan osaamistani ohjelmistokehityksessä, pilviteknologioissa ja kyberturvallisuudessa."
+            >
               I am currently expanding my knowledge of software development,
               cloud technologies and cybersecurity.
             </p>
@@ -178,17 +275,29 @@
           <div class="about-highlights">
             <div class="highlight-card">
               <h3>2027</h3>
-              <p>Expected graduation</p>
+              <p
+                data-en="Expected graduation"
+                data-fi="Arvioitu valmistumisvuosi"
+              >
+                Expected graduation
+              </p>
             </div>
 
             <div class="highlight-card">
               <h3>2</h3>
-              <p>Internship experiences</p>
+              <p data-en="Internship experiences" data-fi="Harjoittelujaksoa">
+                Internship experiences
+              </p>
             </div>
 
             <div class="highlight-card">
               <h3>50+</h3>
-              <p>QA defects documented</p>
+              <p
+                data-en="QA defects documented"
+                data-fi="Dokumentoitua testausvirhettä"
+              >
+                QA defects documented
+              </p>
             </div>
           </div>
         </div>
@@ -198,15 +307,27 @@
       <section class="section section-alt" id="services">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">MY EXPERTISE</p>
-            <h2>What I <span class="gradient-text">Do</span></h2>
+            <p class="eyebrow" data-en="MY EXPERTISE" data-fi="OSAAMISENI">
+              MY EXPERTISE
+            </p>
+
+            <h2>
+              <span data-en="What I" data-fi="Mitä">What I</span>
+              <span class="gradient-text" data-en="Do" data-fi="teen">Do</span>
+            </h2>
           </div>
 
           <div class="service-grid">
             <article class="service-card">
               <div class="service-icon">⌨</div>
-              <h3>Web Development</h3>
-              <p>
+              <h3 data-en="Web Development" data-fi="Verkkokehitys">
+                Web Development
+              </h3>
+
+              <p
+                data-en="Developing responsive websites and web applications using HTML, CSS, JavaScript, React and Django, with experience in API integration."
+                data-fi="Kehitän responsiivisia verkkosivustoja ja verkkosovelluksia HTML:n, CSS:n, JavaScriptin, Reactin ja Djangon avulla. Minulla on myös kokemusta API-rajapintojen integroinnista."
+              >
                 Developing responsive websites and web applications using HTML,
                 CSS, JavaScript, React and Django, with experience in API
                 integration.
@@ -215,8 +336,14 @@
 
             <article class="service-card">
               <div class="service-icon">⌕</div>
-              <h3>Software Testing</h3>
-              <p>
+              <h3 data-en="Software Testing" data-fi="Ohjelmistotestaus">
+                Software Testing
+              </h3>
+
+              <p
+                data-en="Performing manual software testing, identifying and documenting defects, and working with developers to verify bug fixes using Jira."
+                data-fi="Suoritan ohjelmistojen manuaalista testausta, tunnistan ja dokumentoin virheitä sekä teen yhteistyötä kehittäjien kanssa korjausten varmistamiseksi Jiran avulla."
+              >
                 Performing manual software testing, identifying and documenting
                 defects, and working with developers to verify bug fixes using
                 Jira.
@@ -225,8 +352,17 @@
 
             <article class="service-card">
               <div class="service-icon">⌘</div>
-              <h3>IT & Cybersecurity</h3>
-              <p>
+              <h3
+                data-en="IT & Cybersecurity"
+                data-fi="IT ja kyberturvallisuus"
+              >
+                IT & Cybersecurity
+              </h3>
+
+              <p
+                data-en="Building practical knowledge of Linux, networking, cybersecurity fundamentals, penetration testing and cloud security."
+                data-fi="Kehitän käytännön osaamistani Linuxista, tietoverkoista, kyberturvallisuuden perusteista, tietoturvatestauksesta ja pilviturvallisuudesta."
+              >
                 Building practical knowledge of Linux, networking, cybersecurity
                 fundamentals, penetration testing and cloud security.
               </p>
@@ -238,9 +374,26 @@
       <!-- PROJECTS -->
       <section class="section container" id="projects">
         <div class="section-heading">
-          <p class="eyebrow">MY RECENT WORK</p>
-          <h2>Featured <span class="gradient-text">Projects</span></h2>
-          <p class="section-description">
+          <p
+            class="eyebrow"
+            data-en="MY RECENT WORK"
+            data-fi="VIIMEISIMMÄT PROJEKTINI"
+          >
+            MY RECENT WORK
+          </p>
+
+          <h2>
+            <span data-en="Featured" data-fi="Esitellyt">Featured</span>
+            <span class="gradient-text" data-en="Projects" data-fi="projektit"
+              >Projects</span
+            >
+          </h2>
+
+          <p
+            class="section-description"
+            data-en="Academic and practical projects where I applied my technical skills and contributed to development."
+            data-fi="Opintoihin ja käytäntöön liittyviä projekteja, joissa olen soveltanut teknistä osaamistani ja osallistunut kehitystyöhön."
+          >
             Academic and practical projects where I applied my technical skills
             and contributed to development.
           </p>
@@ -251,23 +404,48 @@
           <article class="project-card">
             <div class="project-visual chat-visual">
               <span class="project-index">01</span>
-              <span class="visual-label">SMART ROBOT · AI CHAT</span>
+              <span
+                class="visual-label"
+                data-en="SMART ROBOT · AI CHAT"
+                data-fi="ÄLYROBOTTI · TEKOÄLYKESKUSTELU"
+                >SMART ROBOT · AI CHAT</span
+              >
             </div>
 
             <div class="project-body">
-              <p class="project-category">WEB APPLICATION · 2026</p>
+              <p
+                class="project-category"
+                data-en="WEB APPLICATION · 2026"
+                data-fi="VERKKOSOVELLUS · 2026"
+              >
+                WEB APPLICATION · 2026
+              </p>
 
-              <h3>Chat Agent for a Smart Robot</h3>
+              <h3
+                data-en="Chat Agent for a Smart Robot"
+                data-fi="Älyrobotin keskusteluagentti"
+              >
+                Chat Agent for a Smart Robot
+              </h3>
 
-              <p class="project-description">
+              <p
+                class="project-description"
+                data-en="An interactive AI-powered chat agent developed for a smart robot, combining voice interaction, a virtual mascot and emotion detection. Developed as a group project."
+                data-fi="Älyrobotille kehitetty vuorovaikutteinen tekoälypohjainen keskusteluagentti, jossa yhdistyvät puheohjaus, virtuaalinen maskotti ja tunteiden tunnistus. Toteutettu ryhmäprojektina."
+              >
                 An interactive AI-powered chat agent developed for a smart
                 robot, combining voice interaction, a virtual mascot and emotion
                 detection. Developed as a group project.
               </p>
 
               <div class="contribution">
-                <strong>My contribution</strong>
-                <p>
+                <strong data-en="My contribution" data-fi="Oma panokseni"
+                  >My contribution</strong
+                >
+                <p
+                  data-en="Implemented voice interaction using the Web Speech API, including Finnish and English text-to-speech. Connected speech playback with the mascot's animations, synchronizing mouth movements (open/close) and blinking."
+                  data-fi="Toteutin puhetoiminnon Web Speech API:n avulla, mukaan lukien suomen- ja englanninkielisen puhesynteesin. Yhdistin puheen maskotin animaatioihin synkronoimalla suun liikkeet ja silmien räpyttelyn puheen kanssa."
+                >
                   Implemented voice interaction using the Web Speech API,
                   including Finnish and English text-to-speech. Connected speech
                   playback with the mascot's animations, synchronizing mouth
@@ -282,7 +460,11 @@
                 <span>Speech Synchronization</span>
               </div>
 
-              <p class="private-note">
+              <p
+                class="private-note"
+                data-en="Group project · Source code unavailable"
+                data-fi="Ryhmäprojekti · Lähdekoodi ei ole saatavilla"
+              >
                 Group project · Source code unavailable
               </p>
             </div>
@@ -292,22 +474,42 @@
           <article class="project-card">
             <div class="project-visual gallery-visual">
               <span class="project-index">02</span>
-              <span class="visual-label">IMAGE GALLERY</span>
+              <span
+                class="visual-label"
+                data-en="IMAGE GALLERY"
+                data-fi="KUVAGALLERIA"
+                >IMAGE GALLERY</span
+              >
             </div>
 
             <div class="project-body">
-              <p class="project-category">WEB APPLICATION · 2026</p>
+              <p
+                class="project-category"
+                data-en="WEB APPLICATION · 2026"
+                data-fi="VERKKOSOVELLUS · 2026"
+              >
+                WEB APPLICATION · 2026
+              </p>
 
               <h3>Image Gallery Application</h3>
 
-              <p class="project-description">
+              <p
+                class="project-description"
+                data-en="A collaborative image gallery application with user accounts, collections, likes, comments and following functionality."
+                data-fi="Ryhmässä toteutettu kuvagalleriasovellus, jossa on käyttäjätilit, kokoelmat, tykkäykset, kommentit ja käyttäjien seuraaminen."
+              >
                 A collaborative image gallery application with user accounts,
                 collections, likes, comments and following functionality.
               </p>
 
               <div class="contribution">
-                <strong>My contribution</strong>
-                <p>
+                <strong data-en="My contribution" data-fi="Oma panokseni"
+                  >My contribution</strong
+                >
+                <p
+                  data-en="Created design mockups, planned the user interface style and application workflow, and implemented frontend components."
+                  data-fi="Loin käyttöliittymän suunnittelumallit, suunnittelin sovelluksen ulkoasua ja toimintojen kulkua sekä toteutin frontend-komponentteja."
+                >
                   Created design mockups, planned the user interface style and
                   application workflow, and implemented frontend components.
                 </p>
@@ -321,7 +523,13 @@
                 <span>JavaScript</span>
               </div>
 
-              <p class="private-note">Team project · Source code is private</p>
+              <p
+                class="private-note"
+                data-en="Team project · Source code is private"
+                data-fi="Ryhmäprojekti · Lähdekoodi on yksityinen"
+              >
+                Team project · Source code is private
+              </p>
             </div>
           </article>
 
@@ -329,22 +537,47 @@
           <article class="project-card">
             <div class="project-visual finance-visual">
               <span class="project-index">03</span>
-              <span class="visual-label">PERSONAL FINANCE TRACKER</span>
+              <span
+                class="visual-label"
+                data-en="PERSONAL FINANCE TRACKER"
+                data-fi="HENKILÖKOHTAINEN TALOUDENHALLINTA"
+                >PERSONAL FINANCE TRACKER</span
+              >
             </div>
 
             <div class="project-body">
-              <p class="project-category">DESKTOP APPLICATION · 2025</p>
+              <p
+                class="project-category"
+                data-en="DESKTOP APPLICATION · 2025"
+                data-fi="TYÖPÖYTÄSOVELLUS · 2025"
+              >
+                DESKTOP APPLICATION · 2025
+              </p>
+              <h3
+                data-en="Personal Finance Tracker"
+                data-fi="Henkilökohtainen taloudenhallinta"
+              >
+                Personal Finance Tracker
+              </h3>
 
-              <h3>Personal Finance Tracker</h3>
-
-              <p class="project-description">
+              <p
+                class="project-description"
+                data-en="An application for managing income and expenses with categories, date filters and monthly and yearly financial summaries."
+                data-fi="Sovellus tulojen ja menojen hallintaan. Sovelluksessa voi käyttää kategorioita, päivämääräsuodattimia sekä kuukausi- ja vuosiyhteenvetoja."
+              >
                 An application for managing income and expenses with categories,
                 date filters and monthly and yearly financial summaries.
               </p>
 
               <div class="contribution">
-                <strong>My contribution</strong>
-                <p>
+                <strong data-en="My contribution" data-fi="Oma panokseni"
+                  >My contribution</strong
+                >
+
+                <p
+                  data-en="Designed and developed the Expenses Calculator application using C#. Implemented the core functionality for managing income and expenses, including categories, date filtering and expense calculations."
+                  data-fi="Suunnittelin ja kehitin Expenses Calculator -sovelluksen C#-kielellä. Toteutin tulojen ja menojen hallinnan keskeiset toiminnot, kuten kategoriat, päivämääräsuodatuksen ja menojen laskennan."
+                >
                   Designed and developed the Expenses Calculator application
                   using C#. Implemented the core functionality for managing
                   income and expenses, including categories, date filtering and
@@ -361,6 +594,8 @@
                   href="https://github.com/KohilaKarunakaran/Expenses_calculator"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-en="View source code →"
+                  data-fi="Katso lähdekoodi →"
                 >
                   View source code →
                 </a>
@@ -372,23 +607,48 @@
           <article class="project-card">
             <div class="project-visual web-visual">
               <span class="project-index">04</span>
-              <span class="visual-label">FRONT-END LANDING PAGES</span>
+              <span
+                class="visual-label"
+                data-en="FRONT-END LANDING PAGES"
+                data-fi="FRONTEND-LASKEUTUMISSIVUT"
+                >FRONT-END LANDING PAGES</span
+              >
             </div>
 
             <div class="project-body">
-              <p class="project-category">WEB DEVELOPMENT · INTERNSHIP</p>
+              <p
+                class="project-category"
+                data-en="WEB DEVELOPMENT · INTERNSHIP"
+                data-fi="VERKKOKEHITYS · HARJOITTELU"
+              >
+                WEB DEVELOPMENT · INTERNSHIP
+              </p>
 
-              <h3>Responsive Landing Pages</h3>
+              <h3
+                data-en="Responsive Landing Pages"
+                data-fi="Responsiiviset laskeutumissivut"
+              >
+                Responsive Landing Pages
+              </h3>
 
-              <p class="project-description">
+              <p
+                class="project-description"
+                data-en="A collection of four responsive landing pages developed during a Front-End Web Developer internship, focusing on responsive layouts and interactive web features."
+                data-fi="Neljä responsiivista laskeutumissivua, jotka toteutin frontend-kehittäjän harjoittelun aikana. Työssä keskityin responsiivisiin asetteluihin ja interaktiivisiin verkkotoimintoihin."
+              >
                 A collection of four responsive landing pages developed during a
                 Front-End Web Developer internship, focusing on responsive
                 layouts and interactive web features.
               </p>
 
               <div class="contribution">
-                <strong>My contribution</strong>
-                <p>
+                <strong data-en="My contribution" data-fi="Oma panokseni"
+                  >My contribution</strong
+                >
+                <p
+                  data-en="Independently developed four responsive landing pages using HTML, CSS and JavaScript. Integrated APIs to add dynamic functionality and improve the user experience."
+                  data-fi="Kehitin itsenäisesti neljä responsiivista laskeutumissivua HTML:n, CSS:n ja JavaScriptin avulla. Integroin API-rajapintoja dynaamisten toimintojen ja käyttökokemuksen parantamiseksi."
+                >
                   Independently developed four responsive landing pages using
                   HTML, CSS and JavaScript. Integrated APIs to add dynamic
                   functionality and improve the user experience.
@@ -408,6 +668,8 @@
                   href="https://github.com/KohilaKarunakaran/Landing_Pages"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-en="View source code →"
+                  data-fi="Katso lähdekoodi →"
                 >
                   View source code →
                 </a>
@@ -421,9 +683,24 @@
       <section class="section section-alt" id="experience">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
-            <h2>Professional <span class="gradient-text">Experience</span></h2>
-            <p class="section-description">
+            <p
+              class="eyebrow"
+              data-en="MY PROFESSIONAL JOURNEY"
+              data-fi="AMMATILLINEN POLKUNI"
+            >
+              MY PROFESSIONAL JOURNEY
+            </p>
+            <h2>
+              <span data-en="Professional" data-fi="Työ">Professional</span>
+              <span class="gradient-text" data-en="Experience" data-fi="kokemus"
+                >Experience</span
+              >
+            </h2>
+            <p
+              class="section-description"
+              data-en="Practical experience in web development and software quality assurance."
+              data-fi="Käytännön kokemusta verkkokehityksestä ja ohjelmistojen laadunvarmistuksesta."
+            >
               Practical experience in web development and software quality
               assurance.
             </p>
@@ -432,13 +709,26 @@
           <div class="timeline">
             <div class="timeline-item">
               <span class="timeline-dot"></span>
-              <p class="timeline-date">February 2024 – April 2024</p>
+              <p
+                class="timeline-date"
+                data-en="February 2024 – April 2024"
+                data-fi="helmikuuta 2024 – huhtikuuta 2024"
+              >
+                February 2024 – April 2024
+              </p>
 
-              <h3>Front-End Web Developer Intern</h3>
-
+              <h3
+                data-en="Front-End Web Developer Intern"
+                data-fi="Frontend-kehittäjäharjoittelija"
+              >
+                Front-End Web Developer Intern
+              </h3>
               <p class="timeline-place">Cloudronics Solutions Oy · Espoo</p>
 
-              <p>
+              <p
+                data-en="Developed four responsive landing pages using HTML, CSS and JavaScript. Integrated APIs to display dynamic content and worked on improving page structure and usability."
+                data-fi="Kehitin neljä responsiivista laskeutumissivua HTML:n, CSS:n ja JavaScriptin avulla. Integroin API-rajapintoja dynaamisen sisällön näyttämiseksi ja kehitin sivujen rakennetta ja käytettävyyttä."
+              >
                 Developed four responsive landing pages using HTML, CSS and
                 JavaScript. Integrated APIs to display dynamic content and
                 worked on improving page structure and usability.
@@ -464,13 +754,27 @@
 
             <div class="timeline-item">
               <span class="timeline-dot"></span>
-              <p class="timeline-date">June 2023 – August 2023</p>
+              <p
+                class="timeline-date"
+                data-en="June 2023 – August 2023"
+                data-fi="kesäkuuta 2023 – elokuuta 2023"
+              >
+                June 2023 – August 2023
+              </p>
 
-              <h3>QA Analyst Intern</h3>
+              <h3
+                data-en="QA Analyst Intern"
+                data-fi="Ohjelmistotestauksen harjoittelija"
+              >
+                QA Analyst Intern
+              </h3>
 
               <p class="timeline-place">Cloudronics Solutions Oy · Espoo</p>
 
-              <p>
+              <p
+                data-en="Performed manual software testing, identified and reported application defects, and tracked more than 50 issues using Jira. Worked with developers to verify bug fixes before release."
+                data-fi="Suoritin ohjelmistojen manuaalista testausta, tunnistin ja raportoin sovelluksen virheitä sekä seurasin yli 50 virhettä Jiran avulla. Tein yhteistyötä kehittäjien kanssa varmistaakseni virhekorjausten toimivuuden ennen julkaisua."
+              >
                 Performed manual software testing, identified and reported
                 application defects, and tracked more than 50 issues using Jira.
                 Worked with developers to verify bug fixes before release.
@@ -489,9 +793,23 @@
       <!-- EDUCATION -->
       <section class="section container" id="education">
         <div class="section-heading">
-          <p class="eyebrow">ACADEMIC BACKGROUND</p>
-          <h2>My <span class="gradient-text">Education</span></h2>
-          <p class="section-description">
+          <p class="eyebrow" data-en="ACADEMIC BACKGROUND" data-fi="KOULUTUS">
+            ACADEMIC BACKGROUND
+          </p>
+          <h2>
+            <span data-en="My" data-fi="Minun">My</span>
+            <span
+              class="gradient-text"
+              data-en="Education"
+              data-fi="koulutukseni"
+              >Education</span
+            >
+          </h2>
+          <p
+            class="section-description"
+            data-en="My educational journey in information and communication technology."
+            data-fi="Opintopolkuni tieto- ja viestintätekniikan alalla."
+          >
             My educational journey in information and communication technology.
           </p>
         </div>
@@ -500,9 +818,18 @@
           <div class="timeline-item">
             <span class="timeline-dot"></span>
 
-            <p class="timeline-date">2024 – Present</p>
+            <p
+              class="timeline-date"
+              data-en="2024 – Present"
+              data-fi="2024 – Nykyhetki"
+            >
+              2024 – Present
+            </p>
 
-            <h3>
+            <h3
+              data-en="Bachelor of Engineering – Degree Programme in Information and Communication Technology"
+              data-fi="Insinööri (AMK) – tieto- ja viestintätekniikan koulutus"
+            >
               Bachelor of Engineering – Degree Programme in Information and
               Communication Technology
             </h3>
@@ -511,7 +838,10 @@
               Häme University of Applied Sciences (HAMK) · Riihimäki, Finland
             </p>
 
-            <p>
+            <p
+              data-en="Currently pursuing a Bachelor's degree in ICT, with studies in software development and other information technology subjects. Expected graduation: 2027."
+              data-fi="Suoritan parhaillaan tieto- ja viestintätekniikan insinööritutkintoa. Opintoihini kuuluu ohjelmistokehitystä ja muita tietotekniikan aiheita. Arvioitu valmistumisvuosi: 2027."
+            >
               Currently pursuing a Bachelor's degree in ICT, with studies in
               software development and other information technology subjects.
               Expected graduation: 2027.
@@ -521,16 +851,28 @@
           <div class="timeline-item">
             <span class="timeline-dot"></span>
 
-            <p class="timeline-date">2021 – 2024</p>
+            <p
+              class="timeline-date"
+              data-en="2021 – 2024"
+              data-fi="2021 – 2024"
+            >
+              2021 – 2024
+            </p>
 
-            <h3>
+            <h3
+              data-en="Vocational Qualification in Information and Communications Technology"
+              data-fi="Tieto- ja viestintätekniikan perustutkinto"
+            >
               Vocational Qualification in Information and Communications
               Technology
             </h3>
 
             <p class="timeline-place">Luksia · Lohja, Finland</p>
 
-            <p>
+            <p
+              data-en="Completed vocational studies in information and communication technology."
+              data-fi="Suoritin ammatilliset opinnot tieto- ja viestintätekniikan alalla."
+            >
               Completed vocational studies in information and communication
               technology.
             </p>
@@ -541,13 +883,26 @@
       <!-- SKILLS -->
       <section class="section container" id="skills">
         <div class="section-heading">
-          <p class="eyebrow">TECHNICAL TOOLKIT</p>
-          <h2>My <span class="gradient-text">Skills</span></h2>
+          <p
+            class="eyebrow"
+            data-en="TECHNICAL TOOLKIT"
+            data-fi="TEKNINEN OSAAMINEN"
+          >
+            TECHNICAL TOOLKIT
+          </p>
+          <h2>
+            <span data-en="My" data-fi="Minun">My</span>
+            <span class="gradient-text" data-en="Skills" data-fi="taitoni"
+              >Skills</span
+            >
+          </h2>
         </div>
 
         <div class="skills-grid">
           <div class="skill-card">
-            <h3>Programming Languages</h3>
+            <h3 data-en="Programming Languages" data-fi="Ohjelmointikielet">
+              Programming Languages
+            </h3>
             <div class="skill-list">
               <span>Python</span>
               <span>JavaScript</span>
@@ -557,7 +912,9 @@
           </div>
 
           <div class="skill-card">
-            <h3>Web Development</h3>
+            <h3 data-en="Web Development" data-fi="Verkkokehitys">
+              Web Development
+            </h3>
             <div class="skill-list">
               <span>HTML</span>
               <span>CSS</span>
@@ -568,14 +925,16 @@
           </div>
 
           <div class="skill-card">
-            <h3>Database</h3>
+            <h3 data-en="Database" data-fi="Tietokanta">Database</h3>
             <div class="skill-list">
               <span>MySQL</span>
             </div>
           </div>
 
           <div class="skill-card">
-            <h3>Tools & Platforms</h3>
+            <h3 data-en="Tools & Platforms" data-fi="Työkalut ja alustat">
+              Tools & Platforms
+            </h3>
             <div class="skill-list">
               <span>Git</span>
               <span>GitHub</span>
@@ -585,7 +944,9 @@
           </div>
 
           <div class="skill-card">
-            <h3>Software Testing</h3>
+            <h3 data-en="Software Testing" data-fi="Ohjelmistotestaus">
+              Software Testing
+            </h3>
             <div class="skill-list">
               <span>Manual Testing</span>
               <span>Bug Reporting</span>
@@ -594,22 +955,36 @@
         </div>
 
         <div class="languages">
-          <h3>Languages</h3>
-          <p>English · Finnish</p>
+          <h3 data-en="Languages" data-fi="Kielitaito">Languages</h3>
+          <p data-en="English · Finnish" data-fi="englanti · suomi">
+            English · Finnish
+          </p>
         </div>
       </section>
 
       <!-- CONTACT -->
       <section class="section contact-section" id="contact">
         <div class="container contact-content">
-          <p class="eyebrow">LET'S CONNECT</p>
-
+          <p class="eyebrow" data-en="LET'S CONNECT" data-fi="OTETAAN YHTEYTTÄ">
+            LET'S CONNECT
+          </p>
           <h2>
-            Have an opportunity<br />
-            or a project in mind?
+            <span
+              data-en="Have an opportunity"
+              data-fi="Onko sinulla työmahdollisuus"
+              >Have an opportunity</span
+            ><br />
+            <span
+              data-en="or a project in mind?"
+              data-fi="tai projekti mielessä?"
+              >or a project in mind?</span
+            >
           </h2>
 
-          <p>
+          <p
+            data-en="I am currently looking for internship and entry-level opportunities in ICT, where I can apply my skills, gain practical experience and continue learning."
+            data-fi="Etsin parhaillaan harjoittelu- ja urani alkuvaiheen työmahdollisuuksia ICT-alalta. Haluan hyödyntää osaamistani, kartuttaa käytännön kokemusta ja oppia jatkuvasti lisää."
+          >
             I am currently looking for internship and entry-level opportunities
             in ICT, where I can apply my skills, gain practical experience and
             continue learning.
@@ -618,22 +993,31 @@
           <a
             href="mailto:kohila.karunakaran@student.hamk.fi"
             class="btn btn-primary"
+            data-en="Get in touch →"
+            data-fi="Ota yhteyttä →"
           >
             Get in touch →
           </a>
 
           <div class="contact-links">
-            <a href="mailto:kohila.karunakaran@student.hamk.fi">Email</a>
+            <a
+              href="mailto:kohila.karunakaran@student.hamk.fi"
+              data-en="Email"
+              data-fi="Sähköposti"
+              >Email</a
+            >
             <a
               href="https://www.linkedin.com/in/kohila-karunakaran/"
               target="_blank"
-              rel="noopener noreferrer"
+              data-en="LinkedIn"
+              data-fi="LinkedIn"
               >LinkedIn</a
             >
             <a
               href="https://github.com/KohilaKarunakaran"
               target="_blank"
-              rel="noopener noreferrer"
+              data-en="GitHub"
+              data-fi="GitHub"
               >GitHub</a
             >
           </div>
@@ -644,8 +1028,16 @@
     <!-- FOOTER -->
     <footer>
       <div class="container">
-        <p>© 2026 Kohila Karunakaran. Built with HTML, CSS & JavaScript.</p>
-        <a href="#home">Back to top ↑</a>
+        <p
+          data-en="© 2026 Kohila Karunakaran. Built with HTML, CSS & JavaScript."
+          data-fi="© 2026 Kohila Karunakaran. Toteutettu HTML:llä, CSS:llä ja JavaScriptillä."
+        >
+          © 2026 Kohila Karunakaran. Built with HTML, CSS & JavaScript.
+        </p>
+
+        <a href="#home" data-en="Back to top ↑" data-fi="Takaisin ylös ↑"
+          >Back to top ↑</a
+        >
       </div>
     </footer>
   </body>

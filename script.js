@@ -18,3 +18,34 @@ navLinks.querySelectorAll("a").forEach(link => {
         menuToggle.textContent = "☰";
     });
 });
+
+// Language switching
+const languageButtons = document.querySelectorAll(".lang-btn");
+
+function changeLanguage(language) {
+    // Change text
+    document.querySelectorAll("[data-en][data-fi]").forEach(element => {
+        element.textContent = element.getAttribute(`data-${language}`);
+    });
+
+    // Change CV links
+    document.querySelectorAll("[data-en-href][data-fi-href]").forEach(link => {
+        link.href = link.getAttribute(`data-${language}-href`);
+    });
+
+    // Update active language button
+    languageButtons.forEach(button => {
+        button.classList.toggle(
+            "active",
+            button.getAttribute("data-lang") === language
+        );
+    });
+
+    document.documentElement.lang = language;
+}
+
+languageButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        changeLanguage(button.dataset.lang);
+    });
+});

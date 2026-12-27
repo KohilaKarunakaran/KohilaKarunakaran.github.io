@@ -780,6 +780,30 @@ footer a:hover {
   line-height: 1.8;
 }
 
+/* Language switcher */
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lang-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  padding: 6px 9px;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.3s;
+}
+
+.lang-btn:hover,
+.lang-btn.active {
+  color: var(--primary-light);
+  border-color: var(--primary);
+}
+
 /* =================================
    13. RESPONSIVE DESIGN
 ================================= */
